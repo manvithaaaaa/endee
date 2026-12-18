@@ -1,0 +1,74 @@
+[
+    {
+        "id": "paper_001",
+        "title": "Attention Is All You Need",
+        "authors": "Vaswani et al.",
+        "year": 2017,
+        "topic": "NLP",
+        "venue": "NeurIPS",
+        "abstract": "Proposes the Transformer architecture relying solely on self-attention mechanisms, replacing recurrence and convolutions for sequence transduction tasks with superior parallelization and translation quality."
+    },
+    {
+        "id": "paper_002",
+        "title": "A Unified Approach to Interpreting Model Predictions (SHAP)",
+        "authors": "Lundberg and Lee",
+        "year": 2017,
+        "topic": "Explainable AI",
+        "venue": "NeurIPS",
+        "abstract": "Introduces SHAP (SHapley Additive exPlanations), a game-theoretic framework that assigns each feature an importance value for a particular prediction, unifying prior additive feature attribution methods."
+    },
+    {
+        "id": "paper_003",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "authors": "Lewis et al.",
+        "year": 2020,
+        "topic": "RAG",
+        "venue": "NeurIPS",
+        "abstract": "Combines parametric pre-trained sequence-to-sequence models with a non-parametric dense vector index of Wikipedia, improving factuality and specificity on open-domain question answering."
+    },
+    {
+        "id": "paper_004",
+        "title": "LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+        "authors": "Ke et al.",
+        "year": 2017,
+        "topic": "Machine Learning",
+        "venue": "NeurIPS",
+        "abstract": "Introduces Gradient-based One-Side Sampling (GOSS) and Exclusive Feature Bundling (EFB) to accelerate gradient boosting training speed dramatically on high-dimensional tabular datasets."
+    },
+    {
+        "id": "paper_005",
+        "title": "Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs (HNSW)",
+        "authors": "Malkov and Yashunin",
+        "year": 2018,
+        "topic": "Vector Search",
+        "venue": "IEEE TPAMI",
+        "abstract": "Presents a fully graph-based incremental approximate K-nearest neighbor search algorithm based on navigable small world graphs with hierarchical layers, delivering high recall at low latency."
+    },
+    {
+        "id": "paper_006",
+        "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "authors": "Devlin et al.",
+        "year": 2019,
+        "topic": "NLP",
+        "venue": "NAACL",
+        "abstract": "Pre-trains deep bidirectional representations from unlabeled text using masked language modeling and next sentence prediction, enabling state-of-the-art fine-tuning across NLP benchmarks."
+    },
+    {
+        "id": "paper_007",
+        "title": "Cross-Architecture IoT Malware Detection Using System Calls and SHAP",
+        "authors": "Public Research Example",
+        "year": 2026,
+        "topic": "Cybersecurity",
+        "venue": "IEEE",
+        "abstract": "Evaluates zero-target cross-architecture generalization for IoT malware detection across ARM, MIPS, and x86 using dynamic system-call features, gradient boosting, and TreeSHAP explanations."
+    },
+    {
+        "id": "paper_008",
+        "title": "Sentence-BERT: Sentence Embeddings Using Siamese BERT-Networks",
+        "authors": "Reimers and Gurevych",
+        "year": 2019,
+        "topic": "Vector Search",
+        "venue": "EMNLP",
+        "abstract": "Modifies pre-trained BERT networks with siamese and triplet network structures to derive semantically meaningful sentence embeddings that can be compared efficiently using cosine similarity."
+    }
+]
